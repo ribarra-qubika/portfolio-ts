@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# VS Code
+.vscode/
+
+# Editor temp files
+*.swp
+*.swo
+*~
+
+# Node
+node_modules/
+dist/
+.pnpm-store/
+
+# Local student data (git-ignored per spec)
+data/
+
+# Vite/TS build artifacts
+*.tsbuildinfo
+
+# Env files
+.env
+.env.local
